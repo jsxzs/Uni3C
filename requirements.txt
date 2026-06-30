@@ -10,7 +10,7 @@ einops
 roma
 decord
 ultralytics
-xfuser[flash-attn]
+# xfuser[flash-attn]
 opencv-python==4.11.0.86
 imageio[ffmpeg]
 scipy==1.13.0

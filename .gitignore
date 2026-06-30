@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*_debug.pt
+pytorch3d/
+*.egg-info/
+dist/
+build/
+.eggs/
